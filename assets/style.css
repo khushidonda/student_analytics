@@ -1,0 +1,11 @@
+* { box-sizing: border-box; }
+body { margin: 0; background-color: #F8FAFC; }
+
+.Select-control { background-color: #FFFFFF !important; border: 1px solid #E2E8F0 !important; border-radius: 12px !important; color: #0F172A !important; }
+.Select-value-label { color: #0F172A !important; font-weight: 500; }
+.Select-menu-outer { background-color: #FFFFFF !important; border: 1px solid #E2E8F0 !important; border-radius: 12px !important; margin-top: 4px !important; box-shadow: 0 10px 25px -5px rgba(0,0,0,0.1); }
+.Select-option { padding: 10px 14px !important; color: #475569 !important; font-weight: 500; }
+.Select-option:hover { background-color: #F1F5F9 !important; color: #0F172A !important; }
+
+.fade-in { animation: fadeIn 0.4s ease-out forwards; }
+@keyframes fadeIn { from { opacity: 0; transform: translateY(15px); } to { opacity: 1; transform: translateY(0); } }
